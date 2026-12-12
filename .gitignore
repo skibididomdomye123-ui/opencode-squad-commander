@@ -1,0 +1,13 @@
+# Runtime squad state created inside a consumer project
+.opencode/team/
+
+# Local test installs / scratch apps
+tests/scratch/
+node_modules/
+__pycache__/
+
+# OS / editor noise
+*.log
+.DS_Store
+Thumbs.db
+.vscode/

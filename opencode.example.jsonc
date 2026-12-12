@@ -1,0 +1,22 @@
+// Optional merge snippet for your opencode.json(c).
+// The .opencode/agents/*.md files already carry their own permissions,
+// so most users only need this file if they want commander as default.
+// Merge — do not replace your existing config with this file wholesale.
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Uncomment to make commander the default primary agent:
+  // "default_agent": "squad-commander",
+
+  "agents": {
+    "squad-commander": {
+      "permissions": [
+        { "action": "shell", "resource": "git push *", "effect": "ask" }
+      ]
+    }
+  },
+
+  "permissions": [
+    { "action": "skill", "resource": "squad-commander", "effect": "allow" }
+  ]
+}
